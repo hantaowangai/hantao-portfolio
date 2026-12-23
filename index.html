@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hantao Wang</title>
-<meta name="claude:search" content="Personal website and online CV of Hantao Wang, a hands-on Engineering Manager in Stockholm. One scrolling page with a career timeline chart, detailed work experience, skills, education and contact links. Clean blueprint-style layout with light and dark themes. Also a resume, portfolio or profile page.">
+<meta name="claude:search" content="Personal website and online CV of Hantao Wang, a hands-on Engineering Manager in Stockholm. One scrolling page with a career timeline chart, detailed work experience, skills, education and contact links. Clean layout on warm paper with a gold accent, in light and dark themes. Also a resume, portfolio or profile page.">
 <meta name="description" content="Hantao Wang is a hands-on Engineering Manager in Stockholm with 15 years in software, building distributed teams and scalable platforms across telecom, energy, fintech and mobility.">
 <meta property="og:title" content="Hantao Wang, Engineering Manager">
 <meta property="og:description" content="Hands-on Engineering Manager in Stockholm. 15 years in software, 8 in technical leadership, 5 in people management.">
@@ -14,18 +14,21 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* Layout idea: an engineering drawing sheet. A narrow mono "margin" column carries
-   dates and labels, the wide column carries the prose. One cobalt accent marks
-   management scope; everything else stays ink on cool paper. */
+   dates and labels, the wide column carries the prose. One warm gold accent marks
+   management scope and results; everything else stays ink on warm paper. */
 :root {
-  --paper: #f3f5f7;
-  --sheet: #ffffff;
-  --ink: #0f1a2b;
-  --muted: #56627a;
-  --rule: #d3d9e3;
-  --accent: #1d3fd0;
-  --accent-soft: #dfe5fb;
-  --mid: #7f93c9;
-  --low: #b9c2d3;
+  --paper: #f7f4ed;
+  --sheet: #fffdf8;
+  --ink: #1c1811;
+  --muted: #6a6253;
+  --rule: #e3dccd;
+  --accent: #8a6100;
+  --gold: #c8952a;
+  --gold-text: #a87608;
+  --on-gold: #1c1811;
+  --accent-soft: #f4e8c8;
+  --mid: #8c8371;
+  --low: #d8d1c0;
   --display: "Archivo", "Arial Narrow", Arial, sans-serif;
   --body: "IBM Plex Sans", "Segoe UI", Helvetica, Arial, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -34,28 +37,34 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --paper: #0c111b;
-    --sheet: #121927;
-    --ink: #e8ecf4;
-    --muted: #97a3ba;
-    --rule: #263146;
-    --accent: #8ea6ff;
-    --accent-soft: #1b2750;
-    --mid: #5b6fa8;
-    --low: #38445e;
+    --paper: #13100b;
+    --sheet: #1b1710;
+    --ink: #f2ecdf;
+    --muted: #a79d89;
+    --rule: #322b1f;
+    --accent: #e3b44c;
+    --gold: #d8a53a;
+    --gold-text: #e3b44c;
+    --on-gold: #1c1811;
+    --accent-soft: #3a2e12;
+    --mid: #8b816c;
+    --low: #4b4334;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --paper: #0c111b;
-  --sheet: #121927;
-  --ink: #e8ecf4;
-  --muted: #97a3ba;
-  --rule: #263146;
-  --accent: #8ea6ff;
-  --accent-soft: #1b2750;
-  --mid: #5b6fa8;
-  --low: #38445e;
+  --paper: #13100b;
+  --sheet: #1b1710;
+  --ink: #f2ecdf;
+  --muted: #a79d89;
+  --rule: #322b1f;
+  --accent: #e3b44c;
+  --gold: #d8a53a;
+  --gold-text: #e3b44c;
+  --on-gold: #1c1811;
+  --accent-soft: #3a2e12;
+  --mid: #8b816c;
+  --low: #4b4334;
   color-scheme: dark;
 }
 
@@ -68,6 +77,7 @@ body {
   font-family: var(--body);
   font-size: 17px;
   line-height: 1.6;
+  border-top: 4px solid var(--gold);
 }
 a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
 a:hover { color: var(--accent); }
@@ -104,30 +114,31 @@ h1, h2, h3 { text-wrap: balance; }
   font-family: var(--display);
   font-weight: 800;
   font-stretch: 118%;
-  font-size: clamp(2.3rem, 6.4vw, 4.7rem);
-  line-height: 1.02;
+  font-size: clamp(2.2rem, 5.2vw, 3.9rem);
+  line-height: 1.04;
   letter-spacing: -0.02em;
-  max-width: 15ch;
+  max-width: 14ch;
   margin-top: 18px;
 }
-.hero h1 em { font-style: normal; color: var(--accent); }
+.hero h1 em { font-style: normal; display: block; margin-top: 0.12em; color: var(--gold-text); }
 .hero .lede { max-width: 62ch; margin-top: 26px; font-size: 1.14rem; color: var(--ink); }
 .hero .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
 .btn {
   display: inline-flex; align-items: center; gap: 8px;
   font-family: var(--mono); font-size: 0.82rem; letter-spacing: 0.03em;
-  padding: 11px 18px; border: 1.5px solid var(--ink); border-radius: 2px;
+  padding: 12px 20px; border: 1.5px solid var(--ink); border-radius: 999px;
   text-decoration: none; color: var(--ink); background: transparent;
   transition: background .15s, color .15s, border-color .15s;
 }
 .btn:hover { border-color: var(--accent); color: var(--accent); }
-.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--sheet); }
+.btn.primary { background: var(--gold); border-color: var(--gold); color: var(--on-gold); font-weight: 500; }
 .btn.primary:hover { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 
 .hero-top { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 48px; align-items: end; }
 .portrait { margin: 0; }
-.portrait img { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border: 1px solid var(--rule); border-radius: 2px; background: var(--sheet); }
-.portrait figcaption { margin-top: 10px; }
+.portrait img { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; background: var(--sheet); box-shadow: 14px 14px 0 var(--gold); }
+.portrait { padding: 0 14px 14px 0; }
+.portrait figcaption { margin-top: 24px; }
 .facts {
   display: grid; grid-template-columns: repeat(4, 1fr);
   margin-top: 56px; border-top: 1.5px solid var(--ink);
@@ -139,29 +150,29 @@ h1, h2, h3 { text-wrap: balance; }
 /* Sections */
 section { padding: 64px 0; border-top: 1px solid var(--rule); scroll-margin-top: 54px; }
 .sec-head { display: grid; grid-template-columns: 200px 1fr; gap: 32px; align-items: baseline; margin-bottom: 36px; }
+.sec-head > .mono::before { content: ""; display: inline-block; width: 18px; height: 2px; background: var(--gold); vertical-align: middle; margin-right: 10px; }
 .sec-head h2 { font-family: var(--display); font-weight: 800; font-stretch: 112%; font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.1; letter-spacing: -0.01em; }
 
 /* Approach */
-.pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border: 1px solid var(--rule); background: var(--sheet); }
-.pillars article { padding: 26px 26px 28px; border-left: 1px solid var(--rule); }
-.pillars article:first-child { border-left: 0; }
+.pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.pillars article { padding: 26px 26px 28px; background: var(--sheet); border: 1px solid var(--rule); border-top: 3px solid var(--gold); border-radius: 6px; }
 .pillars h3 { font-family: var(--display); font-weight: 700; font-stretch: 108%; font-size: 1.18rem; margin: 10px 0 10px; }
 .pillars p { color: var(--muted); font-size: 0.98rem; }
 
 /* Results */
-.tiles { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--rule); background: var(--sheet); }
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; background: var(--sheet); }
 .tiles div { padding: 24px 26px 26px; border-left: 1px solid var(--rule); border-top: 1px solid var(--rule); }
 .tiles div:nth-child(3n+1) { border-left: 0; }
 .tiles div:nth-child(-n+3) { border-top: 0; }
-.tiles dt { font-family: var(--display); font-weight: 800; font-stretch: 110%; font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1; color: var(--accent); font-variant-numeric: tabular-nums; }
+.tiles dt { font-family: var(--display); font-weight: 800; font-stretch: 110%; font-size: clamp(2rem, 4.4vw, 3rem); line-height: 1; color: var(--gold-text); font-variant-numeric: tabular-nums; }
 .tiles dd { margin-top: 10px; color: var(--muted); font-size: 0.97rem; line-height: 1.45; max-width: 30ch; }
 .shipped { margin-top: 28px; display: grid; grid-template-columns: 200px 1fr; gap: 32px; }
 .shipped ul { display: grid; gap: 8px; max-width: 68ch; }
 .shipped li { padding-left: 18px; position: relative; }
-.shipped li::before { content: ""; position: absolute; left: 0; top: 0.68em; width: 8px; height: 1.5px; background: var(--accent); }
+.shipped li::before { content: ""; position: absolute; left: 0; top: 0.68em; width: 8px; height: 2px; background: var(--gold); }
 
 /* Case studies */
-.case { background: var(--sheet); border: 1px solid var(--rule); padding: 34px 36px 36px; }
+.case { background: var(--sheet); border: 1px solid var(--rule); border-left: 3px solid var(--gold); border-radius: 6px; padding: 34px 36px 36px; }
 .case + .case { margin-top: 24px; }
 .case h3 { font-family: var(--display); font-weight: 800; font-stretch: 112%; font-size: clamp(1.35rem, 2.6vw, 1.8rem); line-height: 1.15; letter-spacing: -0.01em; margin-top: 10px; max-width: 26ch; }
 .case .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 26px; padding-top: 24px; border-top: 1px solid var(--rule); }
@@ -169,17 +180,17 @@ section { padding: 64px 0; border-top: 1px solid var(--rule); scroll-margin-top:
 .case .steps > div > p.mono { color: var(--accent); margin-bottom: 10px; }
 .case .steps ul { display: grid; gap: 8px; }
 .case .steps li { padding-left: 16px; position: relative; }
-.case .steps li::before { content: ""; position: absolute; left: 0; top: 0.68em; width: 7px; height: 1.5px; background: var(--accent); }
+.case .steps li::before { content: ""; position: absolute; left: 0; top: 0.68em; width: 7px; height: 2px; background: var(--gold); }
 .case .steps b { font-weight: 600; }
 
 /* Timeline chart */
-.chart { background: var(--sheet); border: 1px solid var(--rule); padding: 22px 22px 18px; }
+.chart { background: var(--sheet); border: 1px solid var(--rule); border-radius: 6px; padding: 22px 22px 18px; }
 .legend { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-bottom: 18px; }
 .legend span { display: inline-flex; align-items: center; gap: 8px; }
 .legend i { width: 22px; height: 10px; display: inline-block; }
 .k-eng { background: var(--low); }
 .k-lead { background: var(--mid); }
-.k-mgmt { background: var(--accent); }
+.k-mgmt { background: var(--gold); }
 .rows { display: grid; gap: 7px; }
 .row { display: grid; grid-template-columns: 104px 1fr; gap: 12px; align-items: center; }
 .row .name { font-size: 0.86rem; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -189,7 +200,7 @@ section { padding: 64px 0; border-top: 1px solid var(--rule); scroll-margin-top:
   background-size: calc(100% / 15) 100%;
   border-right: 1px solid var(--rule);
 }
-.bar { position: absolute; top: 3px; bottom: 3px; min-width: 4px; }
+.bar { position: absolute; top: 3px; bottom: 3px; min-width: 4px; border-radius: 2px; }
 .axis { display: grid; grid-template-columns: 104px 1fr; gap: 12px; margin-top: 10px; }
 .axis .ticks { position: relative; height: 18px; }
 .axis .ticks span { position: absolute; top: 0; transform: translateX(-50%); font-family: var(--mono); font-size: 0.7rem; color: var(--muted); font-variant-numeric: tabular-nums; }
@@ -206,7 +217,7 @@ section { padding: 64px 0; border-top: 1px solid var(--rule); scroll-margin-top:
 .job .domain { color: var(--muted); margin-top: 4px; font-size: 0.98rem; }
 .job ul.did { margin-top: 14px; display: grid; gap: 8px; max-width: 68ch; }
 .job ul.did li { padding-left: 18px; position: relative; }
-.job ul.did li::before { content: ""; position: absolute; left: 0; top: 0.68em; width: 8px; height: 1.5px; background: var(--accent); }
+.job ul.did li::before { content: ""; position: absolute; left: 0; top: 0.68em; width: 8px; height: 2px; background: var(--gold); }
 .stack { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
 .stack li { font-family: var(--mono); font-size: 0.72rem; padding: 3px 8px; border: 1px solid var(--rule); background: var(--sheet); color: var(--muted); border-radius: 2px; }
 .scope { display: inline-block; font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.03em; padding: 3px 8px; background: var(--accent-soft); color: var(--accent); border-radius: 2px; justify-self: start; margin-top: 4px; }
@@ -216,27 +227,33 @@ section { padding: 64px 0; border-top: 1px solid var(--rule); scroll-margin-top:
 .skills > div { display: grid; grid-template-columns: 200px 1fr; gap: 32px; padding: 18px 0; border-bottom: 1px solid var(--rule); }
 .skills p { max-width: 68ch; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-.card { background: var(--sheet); border: 1px solid var(--rule); padding: 24px 26px; }
+.card { background: var(--sheet); border: 1px solid var(--rule); border-radius: 6px; padding: 24px 26px; }
 .card h3 { font-family: var(--display); font-weight: 700; font-stretch: 108%; font-size: 1.12rem; margin: 8px 0 4px; }
 .card p { color: var(--muted); font-size: 0.97rem; }
-.langs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 24px; border: 1px solid var(--rule); background: var(--sheet); }
+.langs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 24px; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; background: var(--sheet); }
 .langs div { padding: 16px 20px; border-left: 1px solid var(--rule); }
 .langs div:first-child { border-left: 0; }
 .langs strong { display: block; font-weight: 600; }
 
 /* Contact */
+.contact { background: #1c1811; color: #f7f4ed; border-top: 0; }
+.contact .mono { color: var(--gold); }
+.contact p { color: #cfc7b6; }
+.contact a { text-decoration-color: var(--gold); }
+.contact a:hover { color: var(--gold); }
 .contact h2 { font-family: var(--display); font-weight: 800; font-stretch: 118%; font-size: clamp(1.9rem, 4.6vw, 3.2rem); line-height: 1.05; letter-spacing: -0.02em; max-width: 18ch; }
-.contact p { margin-top: 18px; max-width: 58ch; color: var(--muted); }
+.contact p:not(.mono) { margin-top: 18px; max-width: 58ch; }
 .contact .links { display: grid; gap: 10px; margin-top: 28px; font-size: 1.1rem; }
 .contact .links a { justify-self: start; }
-footer { padding: 26px 0 40px; border-top: 1px solid var(--rule); }
+footer { padding: 26px 0 40px; }
 
 @media (max-width: 760px) {
   body { font-size: 16px; }
   .hero { padding-top: 48px; padding-bottom: 40px; }
   .facts { grid-template-columns: repeat(2, 1fr); row-gap: 8px; }
   .hero-top { grid-template-columns: 1fr; gap: 28px; }
-  .portrait { order: -1; width: 132px; }
+  .portrait { order: -1; width: 140px; padding: 0 8px 8px 0; }
+  .portrait img { box-shadow: 8px 8px 0 var(--gold); }
   .portrait figcaption { display: none; }
   .tiles { grid-template-columns: repeat(2, 1fr); }
   .tiles div:nth-child(3n+1) { border-left: 1px solid var(--rule); }
@@ -250,8 +267,6 @@ footer { padding: 26px 0 40px; border-top: 1px solid var(--rule); }
   .sec-head, .job, .skills > div { grid-template-columns: 1fr; gap: 10px; }
   .job .meta { grid-template-columns: 1fr; gap: 2px; }
   .pillars { grid-template-columns: 1fr; }
-  .pillars article { border-left: 0; border-top: 1px solid var(--rule); }
-  .pillars article:first-child { border-top: 0; }
   .two { grid-template-columns: 1fr; }
   .langs { grid-template-columns: repeat(2, 1fr); }
   .langs div:nth-child(3) { border-left: 0; }
@@ -296,7 +311,7 @@ footer { padding: 26px 0 40px; border-top: 1px solid var(--rule); }
    <div class="hero-top">
     <div>
     <p class="mono">Engineering Manager · Stockholm, Sweden</p>
-    <h1>I lead engineering teams and still design the <em>hard parts</em>.</h1>
+    <h1>Engineers grow on my teams. <em>So does the platform.</em></h1>
     <p class="lede">I'm Hantao. Over 15 years I have gone from writing C++ for Ericsson's mobile network proxy to building and growing distributed teams that ship reliable, scalable platforms across telecom, energy, fintech and micro-mobility. I stay hands-on in architecture, and I lead company-wide AI adoption to multiply what teams can deliver.</p>
     <div class="actions">
       <a class="btn primary" href="#contact">Get in touch</a>

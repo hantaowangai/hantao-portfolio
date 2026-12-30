@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code samples · Hantao Wang</title>
+<meta name="description" content="18 code samples by Hantao Wang in C++, Go, TypeScript, Python and PHP.">
+<link rel="canonical" href="https://hantao.wang/code-samples/">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="samples.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">Hantao Wang</a>
+    <nav aria-label="Site">
+      <a href="../">CV</a>
+      <a href="./" aria-current="page">Code samples</a>
+      <a href="../#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap hero">
+    <p class="mono">Code samples · 2011 to 2022</p>
+    <h1>Code from my years as an engineer and tech lead</h1>
+    <p class="lede">18 samples: 56 files and 11,606 lines across C and C++, Go, TypeScript on Node.js, Python and PHP. Each one is an excerpt, with company names replaced by neutral ones.</p>
+    <nav class="chips" aria-label="Languages"><a href="#cpp">C / C++<span>7</span></a><a href="#go">Go<span>3</span></a><a href="#node">Node.js · TypeScript<span>2</span></a><a href="#python">Python<span>4</span></a><a href="#php">PHP<span>2</span></a></nav>
+  </div>
+  <section id="cpp">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="mono">01 · 7 samples</p>
+        <h2>C / C++</h2>
+      </div>
+      <div class="cards">
+        <a href="tcp-congestion-control/">
+          <h3>TCP congestion control module</h3>
+          <p class="d">A Linux kernel module that registers its own TCP congestion control algorithm: slow start, congestion avoidance driven by round-trip-time and bitrate samples, and the ssthresh and cwnd event hooks.</p>
+          <p class="mono f">2 files · 984 lines</p>
+        </a>
+        <a href="tcp-socket-options/">
+          <h3>TCP socket options and kernel hooks</h3>
+          <p class="d">A kernel module that adds custom get and set socket options through netfilter, with hooks on incoming and outgoing TCP packets, plus the user-space C++ API that calls it.</p>
+          <p class="mono f">3 files · 1,175 lines</p>
+        </a>
+        <a href="tcp-flow-control/">
+          <h3>TCP flow control</h3>
+          <p class="d">Send path of an asynchronous TCP connection: non-blocking send, buffering on EWOULDBLOCK, and reading TCP info to decide how much to read next.</p>
+          <p class="mono f">1 file · 215 lines</p>
+        </a>
+        <a href="socks5/">
+          <h3>SOCKS5 protocol parsers</h3>
+          <p class="d">State-machine parsers for the SOCKS5 handshake: method negotiation, username and password authentication, the connection request, and the UDP packet header.</p>
+          <p class="mono f">8 files · 1,626 lines</p>
+        </a>
+        <a href="traffic-detection-function/">
+          <h3>Traffic detection function</h3>
+          <p class="d">URL matching for traffic classification: string matching rules with wildcards, a query-parameter rule map, and the script bindings that build and search the filter tree.</p>
+          <p class="mono f">6 files · 714 lines</p>
+        </a>
+        <a href="aes-encryption/">
+          <h3>AES encryption</h3>
+          <p class="d">An AES encryption and decryption wrapper with a hexadecimal encoder and decoder.</p>
+          <p class="mono f">4 files · 799 lines</p>
+        </a>
+        <a href="unordered-map/">
+          <h3>Unordered map with a memory-pool allocator</h3>
+          <p class="d">A wrapper around the standard unordered map with a custom hash function and a memory-pool allocator.</p>
+          <p class="mono f">3 files · 185 lines</p>
+        </a>
+      </div>
+    </div>
+  </section>
+  <section id="go">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="mono">02 · 3 samples</p>
+        <h2>Go</h2>
+      </div>
+      <div class="cards">
+        <a href="oms-destinations/">
+          <h3>Order management: trading destinations</h3>
+          <p class="d">Part of an order management service: create, validate, replace and delete trading destinations, track their heartbeat and logon status, build FIX session IDs, and handle order events. Includes table-driven tests.</p>
+          <p class="mono f">5 files · 1,760 lines</p>
+        </a>
+        <a href="sftp-connection/">
+          <h3>SFTP connection</h3>
+          <p class="d">Upload, download and list files over SFTP with password or key authentication.</p>
+          <p class="mono f">1 file · 245 lines</p>
+        </a>
+        <a href="csv-parser/">
+          <h3>CSV parser</h3>
+          <p class="d">Parses a CSV file according to per-file settings: column separator, header lines to skip, and whether to stop at the first empty line.</p>
+          <p class="mono f">1 file · 64 lines</p>
+        </a>
+      </div>
+    </div>
+  </section>
+  <section id="node">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="mono">03 · 2 samples</p>
+        <h2>Node.js · TypeScript</h2>
+      </div>
+      <div class="cards">
+        <a href="room-offers/">
+          <h3>Room offer matching</h3>
+          <p class="d">The service that picks which rooms to offer a co-living applicant: filter by preferences, score and rank rooms, exclude rejected offers, then queue and log the offer. Controller, service, repository and the pure matching functions.</p>
+          <p class="mono f">5 files · 737 lines</p>
+        </a>
+        <a href="jwt/">
+          <h3>JWT sign-in helpers</h3>
+          <p class="d">Signs and verifies JSON Web Tokens for the different kinds of user: back office, community, tenant and guest.</p>
+          <p class="mono f">2 files · 42 lines</p>
+        </a>
+      </div>
+    </div>
+  </section>
+  <section id="python">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="mono">04 · 4 samples</p>
+        <h2>Python</h2>
+      </div>
+      <div class="cards">
+        <a href="bankfile-handler-bgc/">
+          <h3>Bank file handler for Bankgirot</h3>
+          <p class="d">An async Python 3.6 microservice that creates direct-debit mandate files and payment-order files from queue messages, stores them in S3, and parses incoming bank files on a schedule.</p>
+          <p class="mono f">1 file · 333 lines</p>
+        </a>
+        <a href="internetbank-login/">
+          <h3>Internet bank login with Mobile BankID</h3>
+          <p class="d">An async Python 3.6 microservice that starts a Mobile BankID login at a Swedish bank, polls until the user approves, and reads back the account list. One client each for Handelsbanken, Nordea and Swedbank.</p>
+          <p class="mono f">4 files · 531 lines</p>
+        </a>
+        <a href="recipient-internal-api/">
+          <h3>Recipient internal API</h3>
+          <p class="d">Django views behind the invoice recipient pages: BankID authentication, collect and cancel, and reading and updating the recipient&#x27;s settings.</p>
+          <p class="mono f">1 file · 303 lines</p>
+        </a>
+        <a href="youtube-trace-parser/">
+          <h3>YouTube trace log parser</h3>
+          <p class="d">Python 2.7 scripts from 2011 that parse packet-capture logs of YouTube requests, filter duplicate views inside a time window, and compute and plot cache hit ratios. Includes a small PHP script that reads video metadata from the YouTube feed.</p>
+          <p class="mono f">5 files · 843 lines</p>
+        </a>
+      </div>
+    </div>
+  </section>
+  <section id="php">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="mono">05 · 2 samples</p>
+        <h2>PHP</h2>
+      </div>
+      <div class="cards">
+        <a href="bankid/">
+          <h3>BankID authentication</h3>
+          <p class="d">BankID authentication and collect calls over SOAP, with the BankID and recipient table models, validation and access checks.</p>
+          <p class="mono f">3 files · 634 lines</p>
+        </a>
+        <a href="sms-delivery/">
+          <h3>SMS invoice delivery</h3>
+          <p class="d">Sends invoices and reminders by SMS: phone number validation, message building, gateway call, delivery-report check, and usage reporting.</p>
+          <p class="mono f">1 file · 416 lines</p>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap"><p class="mono">Hantao Wang · Stockholm</p></div>
+</footer>
+</body>
+</html>

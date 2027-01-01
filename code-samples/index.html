@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Code samples · Hantao Wang</title>
-<meta name="description" content="19 code samples by Hantao Wang in C++, Go, TypeScript, Python and PHP.">
+<meta name="description" content="20 code samples by Hantao Wang in C++, Go, TypeScript, Python and PHP.">
 <link rel="canonical" href="https://hantao.wang/code-samples/">
 <link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
@@ -29,8 +29,8 @@
   <div class="wrap hero">
     <p class="mono">Code samples · 2011 to today</p>
     <h1>Code from my years as an engineer and tech lead, before AI era</h1>
-    <p class="lede">19 samples: 62 files and 12,365 lines across C and C++, Go, TypeScript on Node.js, Python and PHP. Each one is an excerpt, with company names replaced by neutral ones.</p>
-    <nav class="chips" aria-label="Languages"><a href="#cpp">C / C++<span>7</span></a><a href="#go">Go<span>4</span></a><a href="#node">Node.js · TypeScript<span>2</span></a><a href="#python">Python<span>4</span></a><a href="#php">PHP<span>2</span></a></nav>
+    <p class="lede">20 samples: 68 files and 13,179 lines across C and C++, Go, TypeScript on Node.js, Python and PHP. Each one is an excerpt, with company names replaced by neutral ones.</p>
+    <nav class="chips" aria-label="Languages"><a href="#cpp">C / C++<span>7</span></a><a href="#go">Go<span>5</span></a><a href="#node">Node.js · TypeScript<span>2</span></a><a href="#python">Python<span>4</span></a><a href="#php">PHP<span>2</span></a></nav>
   </div>
   <section id="cpp">
     <div class="wrap">
@@ -80,7 +80,7 @@
   <section id="go">
     <div class="wrap">
       <div class="sec-head">
-        <p class="mono">02 · 4 samples</p>
+        <p class="mono">02 · 5 samples</p>
         <h2>Go</h2>
       </div>
       <div class="cards">
@@ -88,6 +88,11 @@
           <h3>Event-sourced notification center</h3>
           <p class="d">A standalone sample of how I build a notification center today. Senders append a message-created event instead of calling a gateway. A projector builds the read model, a dispatcher renders the channel template, sends the email or SMS and records the result as an event, and a resend is a new message linked to the original. Runs on the standard library alone, with tests.</p>
           <p class="mono f">6 files · 759 lines</p>
+        </a>
+        <a href="manual-tasks/">
+          <h3>Event-sourced manual task system</h3>
+          <p class="d">A standalone sample of a manual task system: the place where an automated workflow hands a step to a person and waits for it. Create, start, complete and reopen are events with the actor on the envelope. A projector builds the to-do list and the who-did-what history, a workflow blocks until the completion signal or a periodic recheck, and a hook closes the tasks of a workflow that finished another way. Standard library only, with tests.</p>
+          <p class="mono f">6 files · 814 lines</p>
         </a>
         <a href="oms-destinations/">
           <h3>Order management: trading destinations</h3>
